@@ -1,0 +1,82 @@
+# macOS
+.DS_Store
+
+# Thumbnails
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+env/
+venv/
+.venv/
+ENV/
+build/
+dist/
+pip-wheel-metadata/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Notebook outputs (keep source .ipynb if you want to track it)
+# Uncomment the next line to ignore all notebooks' outputs if you prefer
+# .ipynb
+
+# Logs and databases
+*.log
+*.sqlite3
+
+# VS Code
+.vscode/
+
+# JetBrains
+.idea/
+
+# System swap/temp
+*~
+*.swp
+
+# Build artifacts
+*.o
+*.obj
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+
+# CMake
+CMakeCache.txt
+cmake_install.cmake
+CMakeFiles/
+
+# llama.cpp / model artifacts - ignore large model files and safetensors/gguf outputs
+/gguf/**/model-*.safetensors
+/gguf/**/model-*.safetensors.*
+/gguf/**/model.safetensors.index.json
+/gguf/**/*.gguf
+
+# safetensors and other large serialized model files anywhere
+*.safetensors
+*.gguf
+*.pt
+*.bin
+
+# outputs and temporary directories
+outputs/
+build-*/
+
+# Docker
+docker-compose.override.yml
+
+# Other
+.env
+.cache/
+.pytest_cache/
+
+# Unsloth compiled cache (large generated artifacts)
+unsloth_compiled_cache/
+
